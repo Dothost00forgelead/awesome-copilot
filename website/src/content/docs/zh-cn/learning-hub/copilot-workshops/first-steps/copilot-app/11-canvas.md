@@ -32,7 +32,7 @@ lastUpdated: 2026-11-13
 5. 打开自动生成的会话。
 6. 确认选定的议题已作为会话上下文提供。
 
-![Repository Issues Kanban Canvas 示意图，包含 Backlog、Plan、Ready 和 Implement 泳道。议题 13“Review screen”正从 Backlog 拖到 Plan 泳道，议题 12“Per-question timer”仍在 Backlog 中。](/images/learning-hub/copilot-workshops/first-steps-app-canvas-kanban.svg)
+![Repository Issues Kanban Canvas 示意图，包含 Backlog、Plan、Ready 和 Implement 泳道。议题 13“Review screen”���从 Backlog 拖到 Plan 泳道，议题 12“Per-question timer”仍在 Backlog 中。](/images/learning-hub/copilot-workshops/first-steps-app-canvas-kanban.svg)
 
 将卡片放入泳道后，Canvas 会将该议题交给新会话，并预先加载议题内容。
 

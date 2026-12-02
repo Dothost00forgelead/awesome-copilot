@@ -1,5 +1,5 @@
 ---
-title: "First Steps with GitHub Copilot app"
+title: "GitHub Copilot app tour"
 description: "Take a guided tour of the GitHub Copilot app by building and shipping a Space Quiz."
 authors:
   - GitHub Copilot Learning Hub Team

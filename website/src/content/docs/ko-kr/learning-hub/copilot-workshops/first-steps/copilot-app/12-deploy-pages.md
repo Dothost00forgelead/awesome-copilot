@@ -46,6 +46,7 @@ Space Quiz는 이미 GitHub 리포지토리에 있지만, 누구나 간단히 �
 ```plaintext
 이 리포지토리의 풀 리퀘스트 <PR_NUMBER>를 검토했으며 병합과 배포를 승인합니다. GitHub Actions를 사용하도록 GitHub Pages를 활성화하고, 필수 검사가 통과한 뒤에만 해당 풀 리퀘스트를 병합한 다음 배포가 성공할 때까지 모니터링해 주세요. 실제 웹사이트의 최종 URL을 알려 주세요. Pages를 활성화하거나 병합할 권한이 없다면 제가 무엇을 승인하거나 해야 하는지 정확히 알려 주세요. 사이트가 실제로 게시되기 전까지 성공했다고 보고하지 마세요.
 ```
+```
 
 ![Space Quiz 풀 리퀘스트 병합, Build website·Upload artifact·Deploy to Pages 단계가 성공한 GitHub Actions 배포 실행, yourname.github.io/space-quiz/에서 열린 Space Quiz를 보여 주는 3단계 다이어그램](/images/learning-hub/copilot-workshops/first-steps-app-pages-deploy.svg)
 

@@ -45,6 +45,7 @@ Replace `<PR_NUMBER>` with the number of the pull request you reviewed, then sen
 
 ```plaintext
 I have reviewed pull request <PR_NUMBER> in this repository and authorize its merge and deployment. Enable GitHub Pages using GitHub Actions, merge that pull request only after required checks pass, and monitor the deployment until it succeeds. Report the final URL of the live website. If you lack permission to enable Pages or merge, tell me exactly what I need to approve or do; do not report success until the site is live.
+````
 ```
 
 ![Three-stage diagram: a merged space-quiz pull request; a successful GitHub Actions Deploy website run with Build website, Upload artifact, and Deploy to Pages steps; and the live Space Quiz at yourname.github.io/space-quiz/.](/images/learning-hub/copilot-workshops/first-steps-app-pages-deploy.svg)
